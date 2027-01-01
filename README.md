@@ -41,4 +41,5 @@ doc-intel-rag-app/
 └── README.md
 ```
 ##Author
+```
 **Deepika Mukku**
